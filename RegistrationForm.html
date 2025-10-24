@@ -2,33 +2,66 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Basic Registration Form</title>
+    <meta name="viewport" content="width=min-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
 </head>
-<body>
-    <h2>D-SMART Registration Form 
-    </h2>
-    <form action="Registration Form">
-        <label for="Surname">Surname</label>
-        <input type="text" Name="Surname"  placeholder="Enter Your Surname">
-        <br> <br>
-        <label for="First Name"> First Name</label>
-        <b><input type="text" Name="First Name" placeholder="Enter Your First Name"></b>
-        <br> <br>
-        <label for="Last Name"> Last Name</label>
-        <input type="text" Name="Last Name" placeholder="Enter Your Last Name">
-        <br> <br>
-        <label for="Email"> Email</label>
-        <input type="text" Name="Email" placeholder="Enter Your Email Address">
-        <br> <br>
-        <p><b>Gender</b></p>
-        <input type="radio" Name="Gender" value="Male"> Male
-        <input type="radio" Name="Gender" value="Female">Female
-        <input type="radio" Name="Gender" value="Prefer Not to Say"> Prefer Not to Say
-        <p><b>Select Your Deparment</b></p>
-        <input type="checkbox" name="Medical Laboratory Science" id="">Medical Laboratory Science
-        <input type="checkbox" name="Computer Engineer" id=""> Computer Engineer
-        <input type="checkbox" name="Medicine"> Medicine
+<body bgcolor="#33333" text="White">
+    <h2 style="text-align: center;" style="display: block;">D-SMART BRAIN BUILDERS</h2>  <h3 style="text-align: center;">COMPUTER TRAINIG AND TUTORIAL CENTER</h3> <h4 style="text-align: center;"> REGISTRATION FORM</h4>
+    <h3>Personal Information</h3>
+    <form>
+        <label for="Name">
+           Name <br><input type="text"  placeholder="Enter Your First Name">
+            <input type="text" placeholder="Enter Your Last Name"> <br> <br>
+           Address <br><input type="text" placeholder="Enter Address"> 
+          Date of Brith <input type="datetime-local">
+         Gender<select name="Gender"> <option value=""></option><option value="Female"> Female</option>
+            <option value="Male"> Male </option>
+          </select> <br> <br>
+         Religion <input type="text" placeholder="Religion">
+         Telphone <input type="tel" placeholder="Mobile"> <br> <br>
+         <h3>Parent/ Guardian Information</h3>
+         Name <input type="text" placeholder="Parent/ Guardian Name ">    
+        Tellphone <input type="tel" placeholder="Parent/Guardian Mobile"><br> <br>
+        Address<input type="text" placeholder="Enter Pent/Guardian Address"> <br> <br>
+        <label for="program">Select Training Program:</label>
+      <select id="program" name="program" required>
+        <option value="">-- Select a Training Program --</option>
+        <option value="Computer Operation">Computer Operation</option>
+        <option value="Microsoft Office Professional">Microsoft Office Professional</option>
+        <option value="Desktop Publishing">Desktop Publishing</option>
+        <option value="Web Development">Web Development</option>
+      </select>
+        <div class="container">
+    <h3>Student Training Agreement</h3>
+    <div class="agreement">
+      <h4>Terms and Conditions</h4>
+      <p>
+        This Student Training Agreement outlines the responsibilities and expectations between the trainee and the training provider.
+      By agreeing to this document, you confirm that you understand and accept the following terms:
+      </p>
+      <ul>
+        <li>You will attend all scheduled training sessions punctually.</li>
+        <li>You will follow all organizational rules and maintain confidentiality.</li>
+        <li>You understand that this training is primarily for educational purposes.</li>
+        <li>You agree to behave professionally and respectfully during the training period.</li>
+      </ul>
+      <p>
+        Violation of any of these terms may result in termination of your training program.
+        Please read carefully and indicate your agreement below.
+      </p>
+    </div>
+
+    <form id="agreementForm">
+      <label>
+        <input type="checkbox" id="agreeCheckbox"> I have read and agree to the Student Training Agreement terms.
+      </label>
+      <br>
+      <button type="submit" id="agreeButton" disabled>I Agree</button>
+    </form>
+  </div>
+
+        </label>
     </form>
 </body>
-</html>
+</html> 
